@@ -7,12 +7,18 @@ An origami puzzle game. You get a sheet of paper and a target shape, and you fol
 It works on a phone or a computer, and there is nothing to install.
 
 <p align="center">
-  <img src="media/fold.gif" width="300" alt="Solving level 20 in three folds" />
+  <a href="media/trailer.mp4"><img src="media/trailer.gif" width="640" alt="Clips from the FOLD trailer" /></a>
 </p>
+
+<p align="center"><a href="media/trailer.mp4">Watch the full trailer with sound (49 seconds)</a></p>
 
 ## How it plays
 
 Drag the paper across a crease to fold it. Each level has a small note showing the shape to make and a limited number of folds to get there. Every level also has a par, which is the fewest folds that can solve it.
+
+<p align="center">
+  <img src="media/fold.gif" width="300" alt="Solving level 20 in three folds" />
+</p>
 
 - 130 levels in 8 chapters, each with its own scenery
 - a masterpiece at the end of every chapter, where the sheet turns into a real origami figure like a boat or a crane
@@ -34,6 +40,6 @@ FOLD is plain JavaScript drawn on canvas and built with Vite. Most of the sound 
 
 ## Source code
 
-The source is private. This repo only has the demo link and screenshots.
+The source is private. This repo only has the demo link, the trailer and screenshots.
 
 © 2026 Rishon Ghosh. All rights reserved. The game, its art, sounds and levels may not be copied or reused without permission.
