@@ -7,10 +7,10 @@ An origami puzzle game. You get a sheet of paper and a target shape, and you fol
 It works on a phone or a computer, and there is nothing to install.
 
 <p align="center">
-  <a href="media/trailer.mp4"><img src="media/trailer.gif" width="640" alt="Clips from the FOLD trailer" /></a>
+  <a href="https://cdn.jsdelivr.net/gh/rishon-g/fold@main/media/trailer.mp4"><img src="media/trailer.gif" width="640" alt="Clips from the FOLD trailer" /></a>
 </p>
 
-<p align="center"><a href="media/trailer.mp4">Watch the full trailer with sound (49 seconds)</a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/rishon-g/fold@main/media/trailer.mp4">Watch the full trailer with sound (49 seconds)</a></p>
 
 ## How it plays
 
